@@ -27,6 +27,7 @@ for your computer (Windows, Linux or macOS). Every package can also build the **
 ## Contents
 - [How it works](#how-it-works)
 - [What you need](#what-you-need)
+- [Webcam motion controls (experimental)](#webcam-motion-controls-experimental)
 - [Windows](#windows) · [Linux](#linux) · [macOS](#macos)
 - [iPhone](#iphone) · [Android](#android)
 - [Performance](#performance)
@@ -100,6 +101,14 @@ get the setup window (redo setup, or **Build for iPhone** / **Build for Android*
 
 Later: the menu entry or `./gtav_launcher` starts the game. `./gtav_launcher --setup` (or the menu
 entry's "Run setup again") opens the setup window with the phone buttons. Logs: `data/logs`.
+
+
+## Webcam motion controls (experimental)
+
+An optional local webcam companion detects jogging in place and forward punches, then sends them to GTA V Recomp through a virtual Xbox 360 controller. It runs separately from the game and does not change the renderer or runtime.
+
+See [motion-controls/README.md](motion-controls/README.md) for Bazzite/Linux installation, uinput setup, camera calibration and privacy details. Start the helper before launching the game so its virtual controller is present when GTA initializes input.
+
 
 ## macOS
 
